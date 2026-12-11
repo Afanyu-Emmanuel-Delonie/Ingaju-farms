@@ -27,7 +27,7 @@ const links = {
 const contact = [
   { icon: MapPin, value: "Rebero Village, Nyagatare District, Eastern Province, Rwanda" },
   { icon: Phone, value: "+250 788 304 921" },
-  { icon: Mail,  value: "support@ingajufarms.com" },
+  { icon: Mail,  value: "info@ingajufarms.com" },
 ];
 
 export default function Footer() {

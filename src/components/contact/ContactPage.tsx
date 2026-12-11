@@ -24,7 +24,7 @@ const INFO = [
   {
     icon: Mail,
     label: "Email",
-    value: "support@ingajufarms.com",
+    value: "info@ingajufarms.com",
     sub: "We reply within 24 hours",
   },
   {

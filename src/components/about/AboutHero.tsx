@@ -7,7 +7,7 @@ export default function AboutHero() {
       {/* Background video */}
       <Image
         className="absolute inset-0 w-full h-full object-cover"
-        src="/images/about/about-1.webp"
+        src="/images/about/about-8.webp"
         alt="Ingaju Farms - About Us"
         fill
         priority

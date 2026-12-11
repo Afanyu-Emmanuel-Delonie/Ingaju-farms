@@ -20,7 +20,7 @@ export default function OurStory() {
                 <Image src="/images/farm/trainings.webp" alt="Students observing dairy cattle during a farm training session" fill sizes="(min-width: 768px) 25vw, 50vw" className="object-cover" />
               </div>
               <div className="relative flex-1 w-full rounded-2xl overflow-hidden">
-                <Image src="/images/about/about-1.webp" alt="Visitors touring the livestock barn at Ingaju Farms" fill sizes="(min-width: 768px) 25vw, 50vw" className="object-cover" />
+                <Image src="/images/about/about-5.webp" alt="Visitors touring the livestock barn at Ingaju Farms" fill sizes="(min-width: 768px) 25vw, 50vw" className="object-cover" />
               </div>
             </motion.div>
             <motion.div variants={item} className="relative h-full w-full rounded-2xl overflow-hidden">
